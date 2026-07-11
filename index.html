@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/drizzle.png">
+
+    <title>Weather App</title>
+</head>
+<body>
+    <div id="centerbody">
+        <Header>
+       <H1>Weather App</H1>
+       <div id="input-btn">
+        <input type="text" placeholder="Enter City" id="input-el"><button  id="searchBTN">search</button>
+       </div>
+    </Header>
+    <main>
+        <div id="icons"><img src="https://openweathermap.org/img/wn/10d@2x.png" alt="" width="150px"></div>
+        <h1 id="degrees">[temperature]</h1>
+        <h3 id="city">[Area]</h3>
+        <h3 id="condition">[Condition]</h3>
+    </main>
+    <footer>
+        <p>Humidity:<span id="humidity"></span></p>
+        <p>Wind:<span id="wind"></span></p>
+        <p>Feels Like:<span id="feels-like"></span></p>
+        
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
